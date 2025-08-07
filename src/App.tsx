@@ -16,6 +16,7 @@ function App() {
 					Learn Solid
 				</a>
 			</header>
+
 		</div>
 	);
 }
